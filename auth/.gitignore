@@ -1,0 +1,5 @@
+encryption_secret.txt
+jwt.es256.pkcs8.base64
+jwt.es256.pub
+jwt.es256.priv
+jwt.es256.pkcs8
